@@ -5,3 +5,4 @@
 - `2025-11-26 15:09:41 +0530` — tighten validation checks
 - `2025-11-26 16:37:41 +0530` — fix edge case
 - `2025-11-27 15:42:10 +0530` — fix websocket reconnect backoff
+- `2025-11-27 15:57:27 +0530` — polish documentation notes
