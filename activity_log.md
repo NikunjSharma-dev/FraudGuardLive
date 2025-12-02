@@ -6,3 +6,4 @@
 - `2025-11-26 16:37:41 +0530` — fix edge case
 - `2025-11-27 15:42:10 +0530` — fix websocket reconnect backoff
 - `2025-11-27 15:57:27 +0530` — polish documentation notes
+- `2025-12-02 13:50:07 +0530` — clean up alert polling interval
