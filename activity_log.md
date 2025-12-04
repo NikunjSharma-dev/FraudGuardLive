@@ -12,3 +12,4 @@
 - `2025-12-02 18:10:14 +0530` — adjust logging output
 - `2025-12-02 20:23:34 +0530` — update live stream metric cards
 - `2025-12-02 21:37:20 +0530` — update notes
+- `2025-12-04 14:17:22 +0530` — tighten validation checks
