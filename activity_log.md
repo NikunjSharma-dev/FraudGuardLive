@@ -14,3 +14,4 @@
 - `2025-12-02 21:37:20 +0530` — update notes
 - `2025-12-04 14:17:22 +0530` — tighten validation checks
 - `2025-12-04 15:32:34 +0530` — update todo checklist
+- `2025-12-04 15:50:57 +0530` — improve error messages
