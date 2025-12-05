@@ -20,3 +20,4 @@
 - `2025-12-05 16:41:30 +0530` — fix off-by-one bug
 - `2025-12-05 17:09:53 +0530` — clean up alert polling interval
 - `2025-12-05 17:32:41 +0530` — add benchmark notes
+- `2025-12-05 18:06:23 +0530` — fix websocket reconnect backoff
