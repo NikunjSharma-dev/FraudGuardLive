@@ -17,3 +17,4 @@
 - `2025-12-04 15:50:57 +0530` — improve error messages
 - `2025-12-05 14:21:21 +0530` — clean up alert polling interval
 - `2025-12-05 15:20:40 +0530` — simplify config handling
+- `2025-12-05 16:41:30 +0530` — fix off-by-one bug
