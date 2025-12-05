@@ -21,3 +21,4 @@
 - `2025-12-05 17:09:53 +0530` — clean up alert polling interval
 - `2025-12-05 17:32:41 +0530` — add benchmark notes
 - `2025-12-05 18:06:23 +0530` — fix websocket reconnect backoff
+- `2025-12-05 18:54:46 +0530` — refactor helper logic
