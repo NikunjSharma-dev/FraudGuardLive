@@ -16,3 +16,4 @@
 - `2025-12-04 15:32:34 +0530` — update todo checklist
 - `2025-12-04 15:50:57 +0530` — improve error messages
 - `2025-12-05 14:21:21 +0530` — clean up alert polling interval
+- `2025-12-05 15:20:40 +0530` — simplify config handling
