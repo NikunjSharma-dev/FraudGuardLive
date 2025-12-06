@@ -23,3 +23,4 @@
 - `2025-12-05 18:06:23 +0530` — fix websocket reconnect backoff
 - `2025-12-05 18:54:46 +0530` — refactor helper logic
 - `2025-12-05 19:19:04 +0530` — update todo checklist
+- `2025-12-06 17:29:54 +0530` — fix edge case
