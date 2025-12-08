@@ -29,3 +29,4 @@
 - `2025-12-06 20:24:31 +0530` — improve error messages
 - `2025-12-06 20:51:38 +0530` — fix off-by-one bug
 - `2025-12-08 13:01:09 +0530` — refactor helper logic
+- `2025-12-08 14:06:23 +0530` — fix off-by-one bug
