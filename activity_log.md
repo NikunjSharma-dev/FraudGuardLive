@@ -35,3 +35,4 @@
 - `2025-12-11 14:43:13 +0530` — update live stream metric cards
 - `2025-12-11 16:28:34 +0530` — fix websocket reconnect backoff
 - `2025-12-11 17:18:57 +0530` — clean up alert polling interval
+- `2025-12-11 17:49:31 +0530` — fix off-by-one bug
