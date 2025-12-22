@@ -37,3 +37,4 @@
 - `2025-12-11 17:18:57 +0530` — clean up alert polling interval
 - `2025-12-11 17:49:31 +0530` — fix off-by-one bug
 - `2025-12-13 21:02:01 +0530` — update live stream metric cards
+- `2025-12-22 12:55:43 +0530` — misc updates
