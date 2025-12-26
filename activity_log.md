@@ -42,3 +42,4 @@
 - `2025-12-26 11:56:00 +0530` — fix websocket reconnect backoff
 - `2025-12-26 13:24:42 +0530` — tighten validation checks
 - `2025-12-26 14:24:52 +0530` — update todo checklist
+- `2025-12-26 14:34:31 +0530` — add benchmark notes
