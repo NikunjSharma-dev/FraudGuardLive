@@ -39,3 +39,4 @@
 - `2025-12-13 21:02:01 +0530` — update live stream metric cards
 - `2025-12-22 12:55:43 +0530` — misc updates
 - `2025-12-22 14:14:39 +0530` — add benchmark notes
+- `2025-12-26 11:56:00 +0530` — fix websocket reconnect backoff
