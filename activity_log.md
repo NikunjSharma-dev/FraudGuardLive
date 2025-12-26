@@ -44,3 +44,4 @@
 - `2025-12-26 14:24:52 +0530` — update todo checklist
 - `2025-12-26 14:34:31 +0530` — add benchmark notes
 - `2025-12-26 15:56:13 +0530` — improve error messages
+- `2025-12-26 17:06:12 +0530` — polish documentation notes
