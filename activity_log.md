@@ -47,3 +47,4 @@
 - `2025-12-26 17:06:12 +0530` — polish documentation notes
 - `2025-12-26 17:11:02 +0530` — clean up formatting
 - `2025-12-26 17:48:22 +0530` — misc updates
+- `2025-12-28 10:48:58 +0530` — adjust logging output
