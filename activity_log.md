@@ -49,3 +49,4 @@
 - `2025-12-26 17:48:22 +0530` — misc updates
 - `2025-12-28 10:48:58 +0530` — adjust logging output
 - `2025-12-28 13:20:57 +0530` — clean up formatting
+- `2025-12-31 10:34:59 +0530` — add benchmark notes
