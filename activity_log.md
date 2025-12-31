@@ -52,3 +52,4 @@
 - `2025-12-31 10:34:59 +0530` — add benchmark notes
 - `2025-12-31 11:58:32 +0530` — clean up formatting
 - `2025-12-31 12:28:45 +0530` — update notes
+- `2025-12-31 12:59:44 +0530` — improve error messages
