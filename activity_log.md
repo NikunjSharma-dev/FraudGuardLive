@@ -55,3 +55,4 @@
 - `2025-12-31 12:59:44 +0530` — improve error messages
 - `2025-12-31 13:41:38 +0530` — minor cleanup
 - `2025-12-31 14:02:41 +0530` — polish documentation notes
+- `2025-12-31 14:24:18 +0530` — fix off-by-one bug
