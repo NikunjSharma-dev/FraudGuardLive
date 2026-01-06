@@ -61,3 +61,4 @@
 - `2025-12-31 17:03:17 +0530` — improve error messages
 - `2025-12-31 17:27:01 +0530` — fix websocket reconnect backoff
 - `2025-12-31 17:43:49 +0530` — update todo checklist
+- `2026-01-06 15:56:35 +0530` — reorganize module structure
