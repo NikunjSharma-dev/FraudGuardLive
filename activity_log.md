@@ -65,3 +65,4 @@
 - `2026-01-06 16:36:59 +0530` — simplify config handling
 - `2026-01-08 15:58:58 +0530` — minor cleanup
 - `2026-01-15 17:43:51 +0530` — fix off-by-one bug
+- `2026-01-15 18:47:14 +0530` — simplify config handling
